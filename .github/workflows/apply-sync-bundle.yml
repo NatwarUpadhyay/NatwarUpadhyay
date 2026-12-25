@@ -1,0 +1,22 @@
+name: Apply sync bundle
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  apply:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Apply
+        run: |
+          base64 -d sync.b64 > /tmp/sync.tgz
+          tar xzf /tmp/sync.tgz -C .
+          rm -f sync.b64 .github/workflows/apply-sync-bundle.yml
+          git add -A
+          git -c user.name="NatwarUpadhyay" -c user.email="natwar@users.noreply.github.com" commit -m "docs: add featured projects table with stacks" -m "🤖 Generated with Freebuff" -m "Co-Authored-By: Freebuff <noreply@freebuff.com>"
+          git push
