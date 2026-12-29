@@ -1,0 +1,23 @@
+[
+  {
+    "arxiv_id": "2612.37946",
+    "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+    "authors": [
+      "Marlena Fl\u00fch",
+      "Tolga Erd\u00f6nmez",
+      "Johannes Lohm\u00f6ller",
+      "Soo-Yon Kim",
+      "Sandra Geisler",
+      "Daniel Truhn",
+      "Klaus Wehrle",
+      "Jan Pennekamp"
+    ],
+    "published": "2026-12-22T00:00:00.000Z",
+    "upvotes": 6,
+    "keywords": "LLM-based multi-agent systems prompt injection prompt infection inter-agent trust information-flow control single-agent IFC global variable store opaque references global taint tracking attribute-based access control trust-differentiated communication schema-enforcing boundary privileged context open-weight models attack-success rate per-tool argument rule MASIF FIDES CaMeL Massette AgentDojo",
+    "url": "https://arxiv.org/abs/2612.37946",
+    "pdf_url": "https://arxiv.org/pdf/2612.37946",
+    "huggingface_url": "https://huggingface.co/papers/2612.37946",
+    "logged_on": "2026-12-29"
+  }
+]
