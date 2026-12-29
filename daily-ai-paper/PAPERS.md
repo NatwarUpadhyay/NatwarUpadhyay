@@ -5,6 +5,14 @@ AI security — added automatically at 10:00 IST by GitHub Actions from
 Hugging Face Daily Papers. No new paper, no commit.
 The log is the point, not the graph.
 
+## 2026-12-29 — Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback
+
+- **arXiv:** [2612.40783](https://arxiv.org/abs/2612.40783) · [PDF](https://arxiv.org/pdf/2612.40783) · [Hugging Face](https://huggingface.co/papers/2612.40783)
+- **Authors:** Weiyao Zhang, Guojin Zhong, Yue Han, Qirong Wen, Yunbo Tao, Shikun Yang, et al.
+- **Published:** 2026-12-24
+- **Read it asking:** What fails first when this agent meets a real tool, a stale API, or a hostile input?
+- **My notes:** _TODO after reading_
+
 ## 2026-12-29 — Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems
 
 - **arXiv:** [2612.37946](https://arxiv.org/abs/2612.37946) · [PDF](https://arxiv.org/pdf/2612.37946) · [Hugging Face](https://huggingface.co/papers/2612.37946)

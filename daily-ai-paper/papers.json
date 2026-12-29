@@ -1,5 +1,27 @@
 [
   {
+    "arxiv_id": "2612.40783",
+    "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+    "authors": [
+      "Weiyao Zhang",
+      "Guojin Zhong",
+      "Yue Han",
+      "Qirong Wen",
+      "Yunbo Tao",
+      "Shikun Yang",
+      "Conghan Yue",
+      "Xingsong Ye",
+      "Zhineng Chen"
+    ],
+    "published": "2026-12-24T00:00:00.000Z",
+    "upvotes": 11,
+    "keywords": "embodied manipulation agentic methods long-horizon manipulation multi-turn visual logs co-evolution framework text memory self-checking executable tools Blackboard retrospective review tool maker visuotactile tasks zero-shot transfer contact-rich insertion Qwen3.8 Flash Next symbolic strategic memory programmatic perception failure-attribution occluded-state accuracy",
+    "url": "https://arxiv.org/abs/2612.40783",
+    "pdf_url": "https://arxiv.org/pdf/2612.40783",
+    "huggingface_url": "https://huggingface.co/papers/2612.40783",
+    "logged_on": "2026-12-29"
+  },
+  {
     "arxiv_id": "2612.37946",
     "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
     "authors": [
