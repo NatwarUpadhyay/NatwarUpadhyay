@@ -1,0 +1,41 @@
+name: Daily AI paper log
+
+on:
+  schedule:
+    # 04:30 UTC = 10:00 IST, every day.
+    - cron: "30 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-ai-paper-log
+  cancel-in-progress: false
+
+jobs:
+  add-paper:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Add today's paper
+        run: python scripts/update_daily_paper.py
+
+      - name: Commit only if the log changed
+        run: |
+          if git diff --quiet; then
+            echo "No new paper today; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add daily-ai-paper/PAPERS.md daily-ai-paper/papers.json
+          git commit -m "docs: add daily AI paper for $(date -u +%F)"
+          git push
