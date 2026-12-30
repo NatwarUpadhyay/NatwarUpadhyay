@@ -153,6 +153,10 @@ def render_log(papers: list[dict]) -> str:
 
 def main() -> int:
     logged = load_logged()
+    today = datetime.now(timezone.utc).date().isoformat()
+    if any(paper.get("logged_on") == today for paper in logged):
+        print(f"A paper is already logged for {today}; leaving the log unchanged.")
+        return 0
     seen = {paper["arxiv_id"] for paper in logged}
     candidates = fetch_candidates()
     new_paper = next((p for p in candidates if p["arxiv_id"] not in seen), None)
@@ -160,7 +164,7 @@ def main() -> int:
         print("No new relevant paper found; leaving the log unchanged.")
         return 0
 
-    new_paper["logged_on"] = datetime.now(timezone.utc).date().isoformat()
+    new_paper["logged_on"] = today
     updated = [new_paper, *logged]
     DATA_PATH.parent.mkdir(parents=True, exist_ok=True)
     DATA_PATH.write_text(json.dumps(updated, indent=2) + "\n", encoding="utf-8")
