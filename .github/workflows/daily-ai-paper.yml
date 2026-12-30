@@ -2,8 +2,14 @@ name: Daily AI paper log
 
 on:
   schedule:
-    # 04:30 UTC = 10:00 IST, every day.
+    # 04:30 UTC = 10:00 IST, every day. GitHub sometimes delays or drops
+    # scheduled runs, so two retry slots follow; the updater is idempotent
+    # per day, so a retry after a successful run makes no commit.
     - cron: "30 4 * * *"
+    # 05:37 UTC = 11:07 IST retry.
+    - cron: "37 5 * * *"
+    # 07:43 UTC = 13:13 IST retry.
+    - cron: "43 7 * * *"
   workflow_dispatch:
 
 permissions:
