@@ -5,6 +5,14 @@ AI security — added automatically at 10:00 IST by GitHub Actions from
 Hugging Face Daily Papers. No new paper, no commit.
 The log is the point, not the graph.
 
+## 2026-12-30 — Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation
+
+- **arXiv:** [2612.44940](https://arxiv.org/abs/2612.44940) · [PDF](https://arxiv.org/pdf/2612.44940) · [Hugging Face](https://huggingface.co/papers/2612.44940)
+- **Authors:** Maohua Li, Qirui Li, Peng Chen, Yiduo Li, Hanlin Tang, Yixuan Xu, et al.
+- **Published:** 2026-12-28
+- **Read it asking:** Is the benchmark measuring the capability it claims, or a convenient proxy?
+- **My notes:** _TODO after reading_
+
 ## 2026-12-29 — Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback
 
 - **arXiv:** [2612.40783](https://arxiv.org/abs/2612.40783) · [PDF](https://arxiv.org/pdf/2612.40783) · [Hugging Face](https://huggingface.co/papers/2612.40783)

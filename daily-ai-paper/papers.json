@@ -1,5 +1,27 @@
 [
   {
+    "arxiv_id": "2612.44940",
+    "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+    "authors": [
+      "Maohua Li",
+      "Qirui Li",
+      "Peng Chen",
+      "Yiduo Li",
+      "Hanlin Tang",
+      "Yixuan Xu",
+      "Kan Liu",
+      "Tao Lan",
+      "Shao-Qun Zhang"
+    ],
+    "published": "2026-12-28T00:00:00.000Z",
+    "upvotes": 13,
+    "keywords": "GIFGen-Bench GIF generation image models motion control temporal quality storyboard frame structure reference adherence fidelity long sequences cross-frame consistency loop continuity open-weight models agentic workflow sprite sheet frame planning GIF repair GIFGen",
+    "url": "https://arxiv.org/abs/2612.44940",
+    "pdf_url": "https://arxiv.org/pdf/2612.44940",
+    "huggingface_url": "https://huggingface.co/papers/2612.44940",
+    "logged_on": "2026-12-30"
+  },
+  {
     "arxiv_id": "2612.40783",
     "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
     "authors": [
