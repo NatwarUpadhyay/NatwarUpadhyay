@@ -2,13 +2,14 @@ name: Daily AI paper log
 
 on:
   schedule:
-    # TEMPORARY TEST SLOTS 30 Dec 2026 — restore 30 4 / 37 5 / 43 7 after testing.
-    # 06:53 UTC = 12:23 IST test.
-    - cron: "53 6 * * *"
-    # 07:03 UTC = 12:33 IST test.
-    - cron: "3 7 * * *"
-    # 07:13 UTC = 12:43 IST test.
-    - cron: "13 7 * * *"
+    # 04:30 UTC = 10:00 IST, every day. GitHub sometimes delays or drops
+    # scheduled runs, so two retry slots follow; the updater is idempotent
+    # per day, so a retry after a successful run makes no commit.
+    - cron: "30 4 * * *"
+    # 05:37 UTC = 11:07 IST retry.
+    - cron: "37 5 * * *"
+    # 07:43 UTC = 13:13 IST retry.
+    - cron: "43 7 * * *"
   workflow_dispatch:
 
 permissions:
