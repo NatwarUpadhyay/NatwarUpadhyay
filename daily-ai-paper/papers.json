@@ -1,5 +1,26 @@
 [
   {
+    "arxiv_id": "2612.47118",
+    "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+    "authors": [
+      "Haowen Sun",
+      "Yiwei Zhang",
+      "Ruian Zeng",
+      "Yanran Zhang",
+      "Wenzhao Zheng",
+      "Jie Zhou",
+      "Yap-Peng Tan",
+      "Jiwen Lu"
+    ],
+    "published": "2026-12-29T00:00:00.000Z",
+    "upvotes": 3,
+    "keywords": "multi-agent world models panoramic video generation perspective video generation joint panoramic and perspective video generation depth-guided scene alignment sparse panorama shared panoramic state PanoExchange Attention bidirectional feature exchange geometry-guided token correspondences perspective streams panoramic context pretrained video generators agentic pipeline PanoXAgent",
+    "url": "https://arxiv.org/abs/2612.47118",
+    "pdf_url": "https://arxiv.org/pdf/2612.47118",
+    "huggingface_url": "https://huggingface.co/papers/2612.47118",
+    "logged_on": "2026-12-31"
+  },
+  {
     "arxiv_id": "2612.44940",
     "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
     "authors": [
