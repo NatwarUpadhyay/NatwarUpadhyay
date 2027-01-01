@@ -5,6 +5,14 @@ AI security — added automatically at 10:00 IST by GitHub Actions from
 Hugging Face Daily Papers. No new paper, no commit.
 The log is the point, not the graph.
 
+## 2027-01-01 — Compiling Omni-Modality via Unified Programmatic Representation
+
+- **arXiv:** [2612.48314](https://arxiv.org/abs/2612.48314) · [PDF](https://arxiv.org/pdf/2612.48314) · [Hugging Face](https://huggingface.co/papers/2612.48314)
+- **Authors:** Yanlin Li, Hongzhan Lin, Meng Luo, Mong-Li Lee, Wynne Hsu
+- **Published:** 2026-12-30
+- **Read it asking:** What fails first when this agent meets a real tool, a stale API, or a hostile input?
+- **My notes:** _TODO after reading_
+
 ## 2026-12-31 — PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State
 
 - **arXiv:** [2612.47118](https://arxiv.org/abs/2612.47118) · [PDF](https://arxiv.org/pdf/2612.47118) · [Hugging Face](https://huggingface.co/papers/2612.47118)

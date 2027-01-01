@@ -1,5 +1,23 @@
 [
   {
+    "arxiv_id": "2612.48314",
+    "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+    "authors": [
+      "Yanlin Li",
+      "Hongzhan Lin",
+      "Meng Luo",
+      "Mong-Li Lee",
+      "Wynne Hsu"
+    ],
+    "published": "2026-12-30T00:00:00.000Z",
+    "upvotes": 1,
+    "keywords": "multimodal large language models omni-modality unified programmatic representation executable program understanding and generation agentic systems training-free system pretrained multimodal model declarative layer realization layer omni-modal outputs semantic alignment cross-modal synergy content preservation multimodal generation",
+    "url": "https://arxiv.org/abs/2612.48314",
+    "pdf_url": "https://arxiv.org/pdf/2612.48314",
+    "huggingface_url": "https://huggingface.co/papers/2612.48314",
+    "logged_on": "2027-01-01"
+  },
+  {
     "arxiv_id": "2612.47118",
     "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
     "authors": [
