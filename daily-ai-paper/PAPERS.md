@@ -5,6 +5,14 @@ AI security — added automatically at 10:00 IST by GitHub Actions from
 Hugging Face Daily Papers. No new paper, no commit.
 The log is the point, not the graph.
 
+## 2027-01-02 — webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?
+
+- **arXiv:** [2612.44359](https://arxiv.org/abs/2612.44359) · [PDF](https://arxiv.org/pdf/2612.44359) · [Hugging Face](https://huggingface.co/papers/2612.44359)
+- **Authors:** Xuanwang Zhang, Yuteng Han, Xinyu Liu, Junze Zhu, Kaiyuan Peng, Yumeng Zhang, et al.
+- **Published:** 2026-12-29
+- **Read it asking:** What fails first when this agent meets a real tool, a stale API, or a hostile input?
+- **My notes:** _TODO after reading_
+
 ## 2027-01-01 — Compiling Omni-Modality via Unified Programmatic Representation
 
 - **arXiv:** [2612.48314](https://arxiv.org/abs/2612.48314) · [PDF](https://arxiv.org/pdf/2612.48314) · [Hugging Face](https://huggingface.co/papers/2612.48314)

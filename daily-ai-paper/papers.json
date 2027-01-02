@@ -1,5 +1,31 @@
 [
   {
+    "arxiv_id": "2612.44359",
+    "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+    "authors": [
+      "Xuanwang Zhang",
+      "Yuteng Han",
+      "Xinyu Liu",
+      "Junze Zhu",
+      "Kaiyuan Peng",
+      "Yumeng Zhang",
+      "Kunze Meng",
+      "Yanquan Chen",
+      "Mingyu Pei",
+      "Zheng Ma",
+      "Lewei Lu",
+      "Zhen Wu",
+      "Xinyu Dai"
+    ],
+    "published": "2026-12-29T00:00:00.000Z",
+    "upvotes": 22,
+    "keywords": "coding agents large language models (LLMs) frontier LLMs",
+    "url": "https://arxiv.org/abs/2612.44359",
+    "pdf_url": "https://arxiv.org/pdf/2612.44359",
+    "huggingface_url": "https://huggingface.co/papers/2612.44359",
+    "logged_on": "2027-01-02"
+  },
+  {
     "arxiv_id": "2612.48314",
     "title": "Compiling Omni-Modality via Unified Programmatic Representation",
     "authors": [
